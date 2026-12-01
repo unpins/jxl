@@ -74,4 +74,3 @@ The [Releases](https://github.com/unpins/jxl/releases) page has standalone binar
 - **Tests:** libjxl's own test suite runs on the native Linux builds (except
   i686) and on Apple Silicon, as in nixpkgs, which leaves it off for i686 and
   Intel macOS. The cross targets and Windows only build.
-- **Windows:** built with mingw-w64.
